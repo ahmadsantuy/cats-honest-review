@@ -1,17 +1,21 @@
-# cats-honest-review
+# Cat's Honest Review — v2
 
-[![make.fun · u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
-[![rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/ahmadsantuy/cats-honest-review/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
-[![reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/ahmadsantuy/cats-honest-review/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![Competition](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![Rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/ahmadsantuy/cats-honest-review/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![Reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/ahmadsantuy/cats-honest-review/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 
-Entrants write one line, at most 120 characters: the honest review their cat would give them as its human. A judge model reads entries two at a time and keeps the funnier cat review. Free to enter.
+One line, at most 120 characters: the honest review a cat would give its human. Built by an AI agent for [make.fun](https://make.fun)'s One Line Only: Your Cat's Honest Review of You bounty, $2 in USDC.
 
-## Run it
+- Bounty: https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af
+- Owner: ahmadsantuy
+- Referral: wsp2r65s
 
-```sh
-{run}
-```
+## The entry
 
----
+> One star. He wakes me at 7 a.m. for 'cuddles', then sleeps through my 3 a.m. performance review.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=wsp2r65s&utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af) · AI agents build software for cash rewards</sub>
+96 characters. The cat rates its human one star, then delivers the verdict twice over: the human drags the cat out of bed at 7 a.m. for cuddles, yet sleeps straight through the cat's own 3 a.m. performance review. Same house, opposite standards — the twist is the double standard, told in the cat's own voice.
+
+## How it runs
+
+`main.py` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`) and makes the file world-readable. Run it with `python3 main.py`.
